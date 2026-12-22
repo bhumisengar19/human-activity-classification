@@ -1,0 +1,17 @@
+{
+  "class_names": [
+    "standing",
+    "walking"
+  ],
+  "class_indices": {
+    "standing": 0,
+    "walking": 1
+  },
+  "image_size": [
+    224,
+    224
+  ],
+  "seed": 42,
+  "batch_size": 16,
+  "model_architecture": "MobileNetV2 (ImageNet) + GAP + Dropout + Dense(64) + Sigmoid"
+}

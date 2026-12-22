@@ -1,0 +1,24 @@
+# Python / Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Environment / Secrets
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Raw dataset downloads & temporary debug artifacts
+raw_dataset/
+raw_dataset_v2/
+*.zip
+results/webcam_debug/
+archive/

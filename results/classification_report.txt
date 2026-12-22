@@ -1,0 +1,17 @@
+=== Human Activity Classification Evaluation Report (Validation) ===
+Validation Samples : 146
+Overall Accuracy   : 1.0000 (100.00%)
+Weighted Precision : 1.0000
+Weighted Recall    : 1.0000
+Weighted F1-Score  : 1.0000
+
+Detailed Classification Report:
+              precision    recall  f1-score   support
+
+    standing     1.0000    1.0000    1.0000        73
+     walking     1.0000    1.0000    1.0000        73
+
+    accuracy                         1.0000       146
+   macro avg     1.0000    1.0000    1.0000       146
+weighted avg     1.0000    1.0000    1.0000       146
+
